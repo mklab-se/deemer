@@ -71,7 +71,7 @@ shared global config (`~/.config/ailloy/config.yaml`). To call a model from a co
 
 ## Conventions
 
-- Edition 2024, MSRV 1.88 (`[workspace.package]`; set by Ailloy 3.x).
+- Edition 2024, MSRV 1.89 (`[workspace.package]`; set by Ailloy, 1.89 since 4.0).
 - All deps are declared in the root `[workspace.dependencies]` and inherited with `.workspace = true`.
   YAML is `serde_norway` (maintained drop-in fork of the deprecated `serde_yaml`; fleet-wide choice).
 - Building from source on Windows needs NASM and CMake on `PATH`: `aws-lc-rs` (reqwest's TLS crypto
