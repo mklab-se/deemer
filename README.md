@@ -9,7 +9,8 @@
 </p>
 
 <p align="center">
-  <strong>deemer 0.4</strong> is here: built on Ailloy 3.0, ready for configs that use the new eval capability and TypeSafe provider.<br>
+  <strong>deemer 0.6</strong> is here: <code>deemer ai config</code> asks plain questions, one line at a
+  time, instead of opening a full-screen dashboard. Built on Ailloy 5.0.<br>
   <a href="CHANGELOG.md"><strong>What's new</strong></a>
 </p>
 
